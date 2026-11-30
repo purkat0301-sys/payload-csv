@@ -1,0 +1,4 @@
+4 row(s), 2 container(s): 2 error(s), 1 warning(s)
+  CAIU1111111: error: unknown-type: row 4: '99XX' is not a known dry-container type
+  MSCU1234567: error: over-payload: 20GP: cargo 30000 kg exceeds planning payload 28200 kg (106.4%)
+  TCLU7654321: warning: tight-payload: 40GP: cargo 26000 kg is above 95% of planning payload 26700 kg (97.4%)
